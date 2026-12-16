@@ -15,9 +15,17 @@
 
 **一台闲置的电视盒子，能不能当一台常开的 AI 工作站？** 我们在一台 4 GB 内存的 RK3528 盒子上搭起了一个手机和电脑都能访问的工作台。
 
-早上用手机说一句「把周末骑行路线整理成一份离线清单」，关掉浏览器，盒子继续工作。回到电脑前，可以接着改路线、下载清单，或让助理到点提醒你出发。
+在手机上告诉**助理**「周末去露营，等大家定好日期，再提醒我买菜」。想直接做一份装备分工表，也可以打开**任务**，点「新任务」。关掉网页，盒子继续工作。回到电脑前，打开同一个任务就能接着改、下载文件。
 
-<a href="https://github.com/NII-AI-Labs/personal-agent-live-in-TV"><img width="100%" alt="阿拉丁神灯工作台演示，助理生成洱海骑行手记与清单" src="https://raw.githubusercontent.com/NII-AI-Labs/personal-agent-live-in-TV/main/docs/assistant.png"></a>
+<a href="https://github.com/NII-AI-Labs/personal-agent-live-in-TV"><img width="100%" alt="阿拉丁神灯桌面工作台，骑行任务和可下载的清单" src="https://raw.githubusercontent.com/NII-AI-Labs/personal-agent-live-in-TV/main/docs/assistant.png"></a>
+
+手机工作台有三个入口。**助理**负责对话和跟进，**任务**用来直接开工、查进度和找成果，**工具**集中管理资源、知识库、频道、自动任务和设置。AI 浏览器打开就能操作。
+
+<p align="center">
+  <img width="31%" alt="助理" src="https://raw.githubusercontent.com/NII-AI-Labs/personal-agent-live-in-TV/main/docs/followup.png">
+  <img width="31%" alt="任务" src="https://raw.githubusercontent.com/NII-AI-Labs/personal-agent-live-in-TV/main/docs/tasks.png">
+  <img width="31%" alt="工具" src="https://raw.githubusercontent.com/NII-AI-Labs/personal-agent-live-in-TV/main/docs/tools.png">
+</p>
 
 <sub>截图使用演示数据。对话、文件和长期记忆保存在盒子上。推理由你配置的模型服务完成，该服务会收到任务所需的内容。</sub>
 
